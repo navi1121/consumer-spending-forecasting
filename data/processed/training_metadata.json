@@ -1,0 +1,54 @@
+{
+  "target_column": "target_pce_growth_next_month",
+  "target_definition": "100 * (PCE[t+1] / PCE[t] - 1), where t is the forecast-origin month",
+  "target_units": "percent, not annualized",
+  "date_columns": [
+    "forecast_origin",
+    "target_month"
+  ],
+  "feature_columns": [
+    "pce_growth_lag1",
+    "pce_growth_lag2",
+    "pce_growth_lag3",
+    "pce_growth_lag6",
+    "pce_growth_lag12",
+    "pce_growth_roll_mean_3",
+    "pce_growth_roll_std_3",
+    "pce_growth_roll_mean_6",
+    "pce_growth_roll_std_6",
+    "inflation_mom_lag1",
+    "inflation_yoy_lag1",
+    "unrate_lag1",
+    "unrate_change_lag1",
+    "fedfunds_lag1",
+    "fedfunds_change_lag1",
+    "umcsent_lag1",
+    "umcsent_change_lag1"
+  ],
+  "spending_only_feature_columns": [
+    "pce_growth_lag1",
+    "pce_growth_lag2",
+    "pce_growth_lag3",
+    "pce_growth_lag6",
+    "pce_growth_lag12",
+    "pce_growth_roll_mean_3",
+    "pce_growth_roll_std_3",
+    "pce_growth_roll_mean_6",
+    "pce_growth_roll_std_6"
+  ],
+  "forecast_origin_definition": "Calendar month-end t",
+  "latest_predictor_observation_month": "t-1",
+  "release_lag_assumption_months": 1,
+  "availability_limit": "Fixed one-month allowance; actual release dates and revision vintages are not verified",
+  "validation_label_rule": "At each validation origin, fit only on labels already released; allow one month after each training target month",
+  "missing_value_policy": "No imputation; remove warm-up, unobserved targets, and incomplete feature rows after constructing all features",
+  "source_panel_rows": 238,
+  "training_table_rows": 222,
+  "excluded_rows_by_reason": {
+    "initial feature warm-up": 13,
+    "missing predictors after warm-up": 2,
+    "next-month target not yet observed": 1
+  },
+  "first_target_month": "2008-03-01",
+  "last_target_month": "2026-10-01"
+}

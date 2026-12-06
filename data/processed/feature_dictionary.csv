@@ -1,0 +1,18 @@
+feature,group,definition,units,latest_observation_month
+pce_growth_lag1,spending_history,Monthly PCE growth in month t-1,percent,t-1
+pce_growth_lag2,spending_history,Monthly PCE growth in month t-2,percent,t-2
+pce_growth_lag3,spending_history,Monthly PCE growth in month t-3,percent,t-3
+pce_growth_lag6,spending_history,Monthly PCE growth in month t-6,percent,t-6
+pce_growth_lag12,spending_history,Monthly PCE growth in month t-12,percent,t-12
+pce_growth_roll_mean_3,spending_history,Mean PCE growth from t-3 through t-1,percent,t-1
+pce_growth_roll_std_3,spending_history,Sample standard deviation of PCE growth from t-3 through t-1 (ddof=1),percentage points,t-1
+pce_growth_roll_mean_6,spending_history,Mean PCE growth from t-6 through t-1,percent,t-1
+pce_growth_roll_std_6,spending_history,Sample standard deviation of PCE growth from t-6 through t-1 (ddof=1),percentage points,t-1
+inflation_mom_lag1,inflation,100 * (CPI[t-1] / CPI[t-2] - 1),percent,t-1
+inflation_yoy_lag1,inflation,100 * (CPI[t-1] / CPI[t-13] - 1),percent,t-1
+unrate_lag1,economic_indicators,UNRATE level in month t-1,percent,t-1
+unrate_change_lag1,economic_indicators,UNRATE[t-1] - UNRATE[t-2],percentage points,t-1
+fedfunds_lag1,economic_indicators,FEDFUNDS level in month t-1,percent,t-1
+fedfunds_change_lag1,economic_indicators,FEDFUNDS[t-1] - FEDFUNDS[t-2],percentage points,t-1
+umcsent_lag1,economic_indicators,UMCSENT level in month t-1,index points,t-1
+umcsent_change_lag1,economic_indicators,UMCSENT[t-1] - UMCSENT[t-2],index points,t-1

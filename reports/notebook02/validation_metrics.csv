@@ -1,0 +1,6 @@
+model,features,settings,MAE,RMSE
+XGBoost: all features,17,"120 trees, depth 2",1.069182585907914,2.47533190711157
+Ridge: spending + sentiment,11,alpha = 10,1.1571081121925904,2.542535855956003
+Ridge: spending,9,alpha = 100,1.1217623555971128,2.5656611253949215
+Ridge: spending + macro,15,alpha = 0.1,1.1817877242747283,2.570484057304303
+Persistence baseline,1,Most recently available growth,1.7743052391718237,3.9912587050528585
