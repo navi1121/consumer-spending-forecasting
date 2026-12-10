@@ -1,6 +1,21 @@
 {
   "selection_metric": "chronological validation RMSE",
   "selected_model": "XGBoost: all features",
+  "final_comparison_models": [
+    "Persistence baseline",
+    "Ridge: spending",
+    "Ridge: spending + macro",
+    "Ridge: all features",
+    "XGBoost: all features"
+  ],
+  "final_selected_model": "XGBoost: all features",
+  "final_comparison_reason": "Nested Ridge groups test macro and then sentiment; full Ridge and XGBoost share all 17 inputs",
+  "ridge_alpha_grid": [
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
   "target_column": "target_pce_growth_next_month",
   "feature_groups": {
     "Ridge: spending": [
@@ -43,6 +58,25 @@
       "pce_growth_roll_std_6",
       "umcsent_lag1",
       "umcsent_change_lag1"
+    ],
+    "Ridge: all features": [
+      "pce_growth_lag1",
+      "pce_growth_lag2",
+      "pce_growth_lag3",
+      "pce_growth_lag6",
+      "pce_growth_lag12",
+      "pce_growth_roll_mean_3",
+      "pce_growth_roll_std_3",
+      "pce_growth_roll_mean_6",
+      "pce_growth_roll_std_6",
+      "inflation_mom_lag1",
+      "inflation_yoy_lag1",
+      "unrate_lag1",
+      "unrate_change_lag1",
+      "fedfunds_lag1",
+      "fedfunds_change_lag1",
+      "umcsent_lag1",
+      "umcsent_change_lag1"
     ]
   },
   "xgboost_features": [
@@ -67,7 +101,8 @@
   "selected_ridge_alphas": {
     "Ridge: spending + sentiment": 10.0,
     "Ridge: spending": 100.0,
-    "Ridge: spending + macro": 0.1
+    "Ridge: spending + macro": 0.1,
+    "Ridge: all features": 0.1
   },
   "xgboost_parameters": {
     "objective": "reg:squarederror",
